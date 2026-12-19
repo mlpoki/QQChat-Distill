@@ -1,0 +1,21 @@
+# 严防误提交个人聊天记录、脱敏映射表与本地运行产物
+*.json
+*.jsonl
+cleaned/
+runs/
+ALIAS_MAP*
+project_state.md
+run_overrides.md
+preprocess_chat.py
+score_metrics.py
+
+# 常见系统与环境杂项
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini
