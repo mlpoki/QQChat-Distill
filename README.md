@@ -2,6 +2,8 @@
 
 > **License**: [MIT](./LICENSE) ｜ **Agent Skills Spec**: Compatible ｜ **Runtime**: Python 3.8+ (Stdlib Only) ｜ **Target**: [MaiBot](https://github.com/Mai-with-u/MaiBot) WebUI
 
+> **调用方式提示**：为避免与 `distilly` 等通用人设 Skill 抢触发，也便于通过 `run_overrides.md` 灵活适配非 QQ 场景，**本 Skill 建议在对话中显式点名调用**（例如明确写出“请调用 `qqchat-distill` Skill”或使用宿主的 `/qqchat-distill` 命令），不建议依赖模糊口语自动唤起。
+
 一个面向本地 AI Agent 的 **QQ 聊天记录 → 人格蒸馏 → 隔离盲测 → MaiBot 实装** 端到端标准工作流 Skill（Skill 标识：`qqchat-distill`）。
 
 它可以指导任意本地 Agent 从零开始，将**已获本人明确同意并脱敏**的 QQ 聊天记录（[QCE](https://github.com/shuakami/qq-chat-exporter) 导出）转化为高还原度的人格母版，经由三层严格隔离盲测与裸档验收收敛封版，最终按需差异化并转译为适用于 [MaiBot](https://github.com/Mai-with-u/MaiBot) WebUI 五槽位（及轻量高 RP 模型）的实装配置。
